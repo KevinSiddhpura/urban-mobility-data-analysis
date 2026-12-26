@@ -124,7 +124,7 @@ If you want to explore the notebook or run the analysis yourself, follow these s
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/KevinSiddhpura/urban-mobility-data-analysis.git
+git clone https://github.com/siddhpurakevin/urban-mobility-data-analysis.git
 cd urban-mobility-data-analysis
 ```
 
